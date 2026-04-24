@@ -1,0 +1,8 @@
+Konum: HAMIDIYE-BIGADIC (BALIKESIR) | Büyüklük: 1.3 | Risk: DÜŞÜK (LOW)
+Konum: HAMIDIYE-BIGADIC (BALIKESIR) | Büyüklük: 1.3 | Risk: DÜŞÜK (LOW)
+Konum: TASOLUK-(BOLU) | Büyüklük: 1.8 | Risk: DÜŞÜK (LOW)
+Konum: TASOLUK-(BOLU) | Büyüklük: 1.8 | Risk: DÜŞÜK (LOW)
+Konum: KAYABASI-KALE (DENIZLI) | Büyüklük: 1.7 | Risk: DÜŞÜK (LOW)
+Konum: KAYABASI-KALE (DENIZLI) | Büyüklük: 1.7 | Risk: DÜŞÜK (LOW)
+Konum: KAYABASI-KALE (DENIZLI) | Büyüklük: 1.7 | Risk: DÜŞÜK (LOW)
+Konum: KAYABASI-KALE (DENIZLI) | Büyüklük: 1.7 | Risk: DÜŞÜK (LOW)

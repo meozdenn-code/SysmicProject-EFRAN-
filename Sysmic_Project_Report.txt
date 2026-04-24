@@ -1,0 +1,19 @@
+Sysmic_Project_Report
+
+Yapılacaklar
+1 - Filtrasyon
+2 - Kişinin konumunu belirt
+3 - Scale limit
+4 - Grafik Oluştur
+5 - csv de sakla 
+6 - excell'de sakla
+7 - saatleri yeniden ayarla
+8 - algoritmayı kur
+9 - tahmin sistemini oluştur
+9 - tüm bu verileri nereden ve kaç saatte çekeceğimi bulmalıyım
+10 - süreci efektif göster
+11 - Bak geçmiş verilere
+12 - novelty aspect
+Düzeltmeler
+1 - Sistem artık 30 sn'de bir çalışıyor.
+2 - Harita eklendi.

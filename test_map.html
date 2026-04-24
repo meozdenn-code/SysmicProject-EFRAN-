@@ -1,0 +1,1752 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <meta http-equiv="refresh" content="30">
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_8b74702afc37d28b184b60c70167499e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_8b74702afc37d28b184b60c70167499e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_8b74702afc37d28b184b60c70167499e = L.map(
+                "map_8b74702afc37d28b184b60c70167499e",
+                {
+                    center: [39.0, 35.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 6,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+
+            
+
+        
+    
+            var tile_layer_3782a7eef13ecfb1c8eb7aea5dabd6c0 = L.tileLayer(
+                "https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 20,
+  "maxNativeZoom": 20,
+  "noWrap": false,
+  "attribution": "\u0026copy; \u003ca href=\"https://www.openstreetmap.org/copyright\"\u003eOpenStreetMap\u003c/a\u003e contributors \u0026copy; \u003ca href=\"https://carto.com/attributions\"\u003eCARTO\u003c/a\u003e",
+  "subdomains": "abcd",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_3782a7eef13ecfb1c8eb7aea5dabd6c0.addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var marker_d5d96f0f54a3fb978c135d7286442a68 = L.marker(
+                [39.2482, 28.9858],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_31f0a3b541d0ace82a9742845aeb05d6 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_992b87384fab293df1759f9e11c89837 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_703ca2068c61d9110ec1e459dac9399b = $(`<div id="html_703ca2068c61d9110ec1e459dac9399b" style="width: 100.0%; height: 100.0%;">📍 YEMISLI-SIMAV (KUTAHYA)<br>📊 Büyüklük: 2.2<br>🕳️ Derinlik: 6.2 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_992b87384fab293df1759f9e11c89837.setContent(html_703ca2068c61d9110ec1e459dac9399b);
+            
+        
+
+        marker_d5d96f0f54a3fb978c135d7286442a68.bindPopup(popup_992b87384fab293df1759f9e11c89837)
+        ;
+
+        
+    
+    
+                marker_d5d96f0f54a3fb978c135d7286442a68.setIcon(div_icon_31f0a3b541d0ace82a9742845aeb05d6);
+            
+    
+            var marker_b403010b3ed0e9112e8e29e1cbb75997 = L.marker(
+                [37.234, 38.6135],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_82edfd2379397432f708138981764b97 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_a52e6970956613f54f938114a7e2488b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_dac45fdb9907aaea4d978cf95f4a2f6e = $(`<div id="html_dac45fdb9907aaea4d978cf95f4a2f6e" style="width: 100.0%; height: 100.0%;">📍 BUGLUCA-BOZOVA (SANLIURFA)<br>📊 Büyüklük: 1.3<br>🕳️ Derinlik: 6.8 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_a52e6970956613f54f938114a7e2488b.setContent(html_dac45fdb9907aaea4d978cf95f4a2f6e);
+            
+        
+
+        marker_b403010b3ed0e9112e8e29e1cbb75997.bindPopup(popup_a52e6970956613f54f938114a7e2488b)
+        ;
+
+        
+    
+    
+                marker_b403010b3ed0e9112e8e29e1cbb75997.setIcon(div_icon_82edfd2379397432f708138981764b97);
+            
+    
+            var marker_1fea89de10f8b0c968e70b641e0a1996 = L.marker(
+                [36.1492, 35.9117],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_3c424310b7cde1a6274043c2c9808914 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_6a51173ea0c85bd2bc6c25f33ef66b64 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e662c54d1b078c562fc5d15a3a5d8a4f = $(`<div id="html_e662c54d1b078c562fc5d15a3a5d8a4f" style="width: 100.0%; height: 100.0%;">📍 KAPISUYU-SAMANDAG (HATAY)<br>📊 Büyüklük: 1.6<br>🕳️ Derinlik: 12.6 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_6a51173ea0c85bd2bc6c25f33ef66b64.setContent(html_e662c54d1b078c562fc5d15a3a5d8a4f);
+            
+        
+
+        marker_1fea89de10f8b0c968e70b641e0a1996.bindPopup(popup_6a51173ea0c85bd2bc6c25f33ef66b64)
+        ;
+
+        
+    
+    
+                marker_1fea89de10f8b0c968e70b641e0a1996.setIcon(div_icon_3c424310b7cde1a6274043c2c9808914);
+            
+    
+            var marker_5c14703eff43c2ec56cda6e66ad39a66 = L.marker(
+                [37.9958, 36.5897],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_a54c5e654bf8e087950841d7a12d33cb = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ae4ee7168a988459c65f1cd6f1d6de3e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_3a9df29e9644d46ba380600c7e291e1f = $(`<div id="html_3a9df29e9644d46ba380600c7e291e1f" style="width: 100.0%; height: 100.0%;">📍 KARAAHMET-GOKSUN (KAHRAMANMARAS)<br>📊 Büyüklük: 1.4<br>🕳️ Derinlik: 5.4 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_ae4ee7168a988459c65f1cd6f1d6de3e.setContent(html_3a9df29e9644d46ba380600c7e291e1f);
+            
+        
+
+        marker_5c14703eff43c2ec56cda6e66ad39a66.bindPopup(popup_ae4ee7168a988459c65f1cd6f1d6de3e)
+        ;
+
+        
+    
+    
+                marker_5c14703eff43c2ec56cda6e66ad39a66.setIcon(div_icon_a54c5e654bf8e087950841d7a12d33cb);
+            
+    
+            var marker_9885d7ac497ec6bf1b3ca7b669744d43 = L.marker(
+                [36.254, 25.6047],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_5313ea8071735361fa746a8336b4a9cd = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_6f36e705cc1b8828c1f7b0aa5dfd4871 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_d914b72494f340af7b4b3954698e9cca = $(`<div id="html_d914b72494f340af7b4b3954698e9cca" style="width: 100.0%; height: 100.0%;">📍 EGE DENIZI<br>📊 Büyüklük: 1.9<br>🕳️ Derinlik: 2.3 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_6f36e705cc1b8828c1f7b0aa5dfd4871.setContent(html_d914b72494f340af7b4b3954698e9cca);
+            
+        
+
+        marker_9885d7ac497ec6bf1b3ca7b669744d43.bindPopup(popup_6f36e705cc1b8828c1f7b0aa5dfd4871)
+        ;
+
+        
+    
+    
+                marker_9885d7ac497ec6bf1b3ca7b669744d43.setIcon(div_icon_5313ea8071735361fa746a8336b4a9cd);
+            
+    
+            var marker_992b76bb007765d1028f5c5d8d68d83e = L.marker(
+                [39.2767, 28.1508],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_64d44e4ec0fde5977b63f1c28cc54901 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_a7e63990947e6763da1b0148139c1125 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9465a6084e00c248a8d10d39a5ef26e6 = $(`<div id="html_9465a6084e00c248a8d10d39a5ef26e6" style="width: 100.0%; height: 100.0%;">📍 KARAAGAC-SINDIRGI (BALIKESIR)<br>📊 Büyüklük: 1.1<br>🕳️ Derinlik: 8.2 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_a7e63990947e6763da1b0148139c1125.setContent(html_9465a6084e00c248a8d10d39a5ef26e6);
+            
+        
+
+        marker_992b76bb007765d1028f5c5d8d68d83e.bindPopup(popup_a7e63990947e6763da1b0148139c1125)
+        ;
+
+        
+    
+    
+                marker_992b76bb007765d1028f5c5d8d68d83e.setIcon(div_icon_64d44e4ec0fde5977b63f1c28cc54901);
+            
+    
+            var marker_babd29fcf70653e5c663f711a32d49b4 = L.marker(
+                [34.9975, 25.9748],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_23e0cdb64fd19c2e48916136853cc838 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_6d778cbaa6f3149c402c6a981dc85fcc = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e8f1b6445dcc523e56646c2952c886e8 = $(`<div id="html_e8f1b6445dcc523e56646c2952c886e8" style="width: 100.0%; height: 100.0%;">📍 GIRIT ADASI (AKDENIZ)<br>📊 Büyüklük: 2.1<br>🕳️ Derinlik: 5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_6d778cbaa6f3149c402c6a981dc85fcc.setContent(html_e8f1b6445dcc523e56646c2952c886e8);
+            
+        
+
+        marker_babd29fcf70653e5c663f711a32d49b4.bindPopup(popup_6d778cbaa6f3149c402c6a981dc85fcc)
+        ;
+
+        
+    
+    
+                marker_babd29fcf70653e5c663f711a32d49b4.setIcon(div_icon_23e0cdb64fd19c2e48916136853cc838);
+            
+    
+            var marker_84c3bce193cc4bad172dde493c2ccdee = L.marker(
+                [34.8577, 26.0102],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_74158dedd12f908a884ae96bfdb82b60 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_63f8cf2a5118fb400c85657e119eb23d = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c32cac3760042e39c66df0228f464e69 = $(`<div id="html_c32cac3760042e39c66df0228f464e69" style="width: 100.0%; height: 100.0%;">📍 GIRIT ADASI ACIKLARI (AKDENIZ)<br>📊 Büyüklük: 2.4<br>🕳️ Derinlik: 5.6 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_63f8cf2a5118fb400c85657e119eb23d.setContent(html_c32cac3760042e39c66df0228f464e69);
+            
+        
+
+        marker_84c3bce193cc4bad172dde493c2ccdee.bindPopup(popup_63f8cf2a5118fb400c85657e119eb23d)
+        ;
+
+        
+    
+    
+                marker_84c3bce193cc4bad172dde493c2ccdee.setIcon(div_icon_74158dedd12f908a884ae96bfdb82b60);
+            
+    
+            var marker_c72974214d28ba1bb7066b1eb6bba3ed = L.marker(
+                [40.8882, 31.6742],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_711b7fdedef5df671d1adc1035816d99 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_ce9510da30907d911fe8454fdc79ef0b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5c8bb0bb6e6e71a310be0ad4aabc9b1f = $(`<div id="html_5c8bb0bb6e6e71a310be0ad4aabc9b1f" style="width: 100.0%; height: 100.0%;">📍 MESCICELE-(BOLU)<br>📊 Büyüklük: 1.2<br>🕳️ Derinlik: 15.3 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_ce9510da30907d911fe8454fdc79ef0b.setContent(html_5c8bb0bb6e6e71a310be0ad4aabc9b1f);
+            
+        
+
+        marker_c72974214d28ba1bb7066b1eb6bba3ed.bindPopup(popup_ce9510da30907d911fe8454fdc79ef0b)
+        ;
+
+        
+    
+    
+                marker_c72974214d28ba1bb7066b1eb6bba3ed.setIcon(div_icon_711b7fdedef5df671d1adc1035816d99);
+            
+    
+            var marker_70111a7ab6daa1ad659785f7037237f5 = L.marker(
+                [36.259, 25.6023],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_cbe791279691d68eca79fdc40e60a984 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_0215327b3b78e37c80f85b24c10e8237 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_89d863e051a0ce6b0aba834dfd6c64e1 = $(`<div id="html_89d863e051a0ce6b0aba834dfd6c64e1" style="width: 100.0%; height: 100.0%;">📍 EGE DENIZI<br>📊 Büyüklük: 2.0<br>🕳️ Derinlik: 5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_0215327b3b78e37c80f85b24c10e8237.setContent(html_89d863e051a0ce6b0aba834dfd6c64e1);
+            
+        
+
+        marker_70111a7ab6daa1ad659785f7037237f5.bindPopup(popup_0215327b3b78e37c80f85b24c10e8237)
+        ;
+
+        
+    
+    
+                marker_70111a7ab6daa1ad659785f7037237f5.setIcon(div_icon_cbe791279691d68eca79fdc40e60a984);
+            
+    
+            var marker_ab869e106ac0df1641dea91f3c03a5d7 = L.marker(
+                [38.8383, 25.92],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_c1cc3687680fe494f39597eef71fb5b3 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_07d7995b2c324ad7661936fd27f46007 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_2c9647fb59212f0b85c01e8f40792599 = $(`<div id="html_2c9647fb59212f0b85c01e8f40792599" style="width: 100.0%; height: 100.0%;">📍 EGE DENIZI<br>📊 Büyüklük: 1.6<br>🕳️ Derinlik: 7 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_07d7995b2c324ad7661936fd27f46007.setContent(html_2c9647fb59212f0b85c01e8f40792599);
+            
+        
+
+        marker_ab869e106ac0df1641dea91f3c03a5d7.bindPopup(popup_07d7995b2c324ad7661936fd27f46007)
+        ;
+
+        
+    
+    
+                marker_ab869e106ac0df1641dea91f3c03a5d7.setIcon(div_icon_c1cc3687680fe494f39597eef71fb5b3);
+            
+    
+            var marker_a3ba5be26fa15687b26d30edf58518ec = L.marker(
+                [37.682, 26.9468],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_0cfa410480b6b1abd13bcbdf8c247588 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_8461e8c15301c2a8ab185e12c9244fdd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_53421ba5dc87e92601984822162dd563 = $(`<div id="html_53421ba5dc87e92601984822162dd563" style="width: 100.0%; height: 100.0%;">📍 MILLI PARK-KUSADASI (AYDIN)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 7.9 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_8461e8c15301c2a8ab185e12c9244fdd.setContent(html_53421ba5dc87e92601984822162dd563);
+            
+        
+
+        marker_a3ba5be26fa15687b26d30edf58518ec.bindPopup(popup_8461e8c15301c2a8ab185e12c9244fdd)
+        ;
+
+        
+    
+    
+                marker_a3ba5be26fa15687b26d30edf58518ec.setIcon(div_icon_0cfa410480b6b1abd13bcbdf8c247588);
+            
+    
+            var marker_e69eaf31b57032795638c168b6fb54dc = L.marker(
+                [36.7727, 26.1662],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_8560f753a1ad4d9696bd04e3aaa9d87a = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_47ae43b7df22b78660402d1adf6d5e6b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_84c77622d5b192f790d30458efd8d5a9 = $(`<div id="html_84c77622d5b192f790d30458efd8d5a9" style="width: 100.0%; height: 100.0%;">📍 EGE DENIZI<br>📊 Büyüklük: 1.8<br>🕳️ Derinlik: 5.5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_47ae43b7df22b78660402d1adf6d5e6b.setContent(html_84c77622d5b192f790d30458efd8d5a9);
+            
+        
+
+        marker_e69eaf31b57032795638c168b6fb54dc.bindPopup(popup_47ae43b7df22b78660402d1adf6d5e6b)
+        ;
+
+        
+    
+    
+                marker_e69eaf31b57032795638c168b6fb54dc.setIcon(div_icon_8560f753a1ad4d9696bd04e3aaa9d87a);
+            
+    
+            var marker_b9a96ccc28b6205ed68245e005a7bf80 = L.marker(
+                [38.8432, 43.5525],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_dd9c415cd52d50d93ab273fb1ee48e7a = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_bce062e1bc5feabe6965c6e3b6c31834 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f18ff9f987272849e57e48d6c3123257 = $(`<div id="html_f18ff9f987272849e57e48d6c3123257" style="width: 100.0%; height: 100.0%;">📍 BAGDASAN-(VAN)<br>📊 Büyüklük: 1.9<br>🕳️ Derinlik: 5.7 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_bce062e1bc5feabe6965c6e3b6c31834.setContent(html_f18ff9f987272849e57e48d6c3123257);
+            
+        
+
+        marker_b9a96ccc28b6205ed68245e005a7bf80.bindPopup(popup_bce062e1bc5feabe6965c6e3b6c31834)
+        ;
+
+        
+    
+    
+                marker_b9a96ccc28b6205ed68245e005a7bf80.setIcon(div_icon_dd9c415cd52d50d93ab273fb1ee48e7a);
+            
+    
+            var marker_2c57d7579d1dd2520dcdb3f8bf3f36ce = L.marker(
+                [37.2527, 38.6298],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_d613ea2114f53dcdbd57c9d7aa67fd04 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_5e15449b74122deba5bb9c52e8283b53 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_5bb9303a0eb11397012faec63d6f652b = $(`<div id="html_5bb9303a0eb11397012faec63d6f652b" style="width: 100.0%; height: 100.0%;">📍 BUGLUCA-BOZOVA (SANLIURFA)<br>📊 Büyüklük: 1.3<br>🕳️ Derinlik: 9.9 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_5e15449b74122deba5bb9c52e8283b53.setContent(html_5bb9303a0eb11397012faec63d6f652b);
+            
+        
+
+        marker_2c57d7579d1dd2520dcdb3f8bf3f36ce.bindPopup(popup_5e15449b74122deba5bb9c52e8283b53)
+        ;
+
+        
+    
+    
+                marker_2c57d7579d1dd2520dcdb3f8bf3f36ce.setIcon(div_icon_d613ea2114f53dcdbd57c9d7aa67fd04);
+            
+    
+            var marker_84a14ab8250d46a7c977fa0ab6debf00 = L.marker(
+                [39.7868, 37.5848],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_1a100d71c3ff8a29a9588a60eed20f21 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_e1ebfb8b7c1e6e478ddded295f32112e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9663e5d13422c396aa1e86878aec40e2 = $(`<div id="html_9663e5d13422c396aa1e86878aec40e2" style="width: 100.0%; height: 100.0%;">📍 TOPCUYENIKOY-HAFIK (SIVAS)<br>📊 Büyüklük: 2.0<br>🕳️ Derinlik: 5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_e1ebfb8b7c1e6e478ddded295f32112e.setContent(html_9663e5d13422c396aa1e86878aec40e2);
+            
+        
+
+        marker_84a14ab8250d46a7c977fa0ab6debf00.bindPopup(popup_e1ebfb8b7c1e6e478ddded295f32112e)
+        ;
+
+        
+    
+    
+                marker_84a14ab8250d46a7c977fa0ab6debf00.setIcon(div_icon_1a100d71c3ff8a29a9588a60eed20f21);
+            
+    
+            var marker_0c168d178f54a2348b8472c948e8867a = L.marker(
+                [38.3027, 38.8225],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_9f2911ae952a7b6ed7dc3137b0b09c5d = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_2b3f9b460ec4cdc682117045d553dadb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5a70ee8f150c8979eca030d3b2565f7 = $(`<div id="html_a5a70ee8f150c8979eca030d3b2565f7" style="width: 100.0%; height: 100.0%;">📍 BOLUKKAYA-PUTURGE (MALATYA)<br>📊 Büyüklük: 1.6<br>🕳️ Derinlik: 5.4 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_2b3f9b460ec4cdc682117045d553dadb.setContent(html_a5a70ee8f150c8979eca030d3b2565f7);
+            
+        
+
+        marker_0c168d178f54a2348b8472c948e8867a.bindPopup(popup_2b3f9b460ec4cdc682117045d553dadb)
+        ;
+
+        
+    
+    
+                marker_0c168d178f54a2348b8472c948e8867a.setIcon(div_icon_9f2911ae952a7b6ed7dc3137b0b09c5d);
+            
+    
+            var marker_b03a9767c12513224426c5a0ac724e54 = L.marker(
+                [38.2823, 38.8157],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_97ba7a20e7a7f5a4c877b25726a9e901 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_c0bcf1556717545f289f0d1c0029de6b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_85dcce6dab80c96c85651f60a10fd036 = $(`<div id="html_85dcce6dab80c96c85651f60a10fd036" style="width: 100.0%; height: 100.0%;">📍 AKTARLI-PUTURGE (MALATYA)<br>📊 Büyüklük: 2.5<br>🕳️ Derinlik: 3.3 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_c0bcf1556717545f289f0d1c0029de6b.setContent(html_85dcce6dab80c96c85651f60a10fd036);
+            
+        
+
+        marker_b03a9767c12513224426c5a0ac724e54.bindPopup(popup_c0bcf1556717545f289f0d1c0029de6b)
+        ;
+
+        
+    
+    
+                marker_b03a9767c12513224426c5a0ac724e54.setIcon(div_icon_97ba7a20e7a7f5a4c877b25726a9e901);
+            
+    
+            var marker_896cca07e43cec81a9eb7a5e188dbd12 = L.marker(
+                [39.3642, 40.8663],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_c54cefeeeda8a168fc44e2d84908bc48 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_0018b0a0cfc9ebcd443c273f539e980f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1a7e6b9f2ebc964a196d9277c9bdc3a6 = $(`<div id="html_1a7e6b9f2ebc964a196d9277c9bdc3a6" style="width: 100.0%; height: 100.0%;">📍 KIZILCUBUK-KARLIOVA (BINGOL)<br>📊 Büyüklük: 2.1<br>🕳️ Derinlik: 6.1 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_0018b0a0cfc9ebcd443c273f539e980f.setContent(html_1a7e6b9f2ebc964a196d9277c9bdc3a6);
+            
+        
+
+        marker_896cca07e43cec81a9eb7a5e188dbd12.bindPopup(popup_0018b0a0cfc9ebcd443c273f539e980f)
+        ;
+
+        
+    
+    
+                marker_896cca07e43cec81a9eb7a5e188dbd12.setIcon(div_icon_c54cefeeeda8a168fc44e2d84908bc48);
+            
+    
+            var marker_6b630ae666ee220f616ccf28fa0624ab = L.marker(
+                [35.9878, 30.4422],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_cdda53c71d614641d71f43e22a2bb38f = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_a684a36197f29c947ea0232c25e80eb4 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_32bc951953d2faab3a7b3534592021c4 = $(`<div id="html_32bc951953d2faab3a7b3534592021c4" style="width: 100.0%; height: 100.0%;">📍 AKDENIZ<br>📊 Büyüklük: 2.3<br>🕳️ Derinlik: 17 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_a684a36197f29c947ea0232c25e80eb4.setContent(html_32bc951953d2faab3a7b3534592021c4);
+            
+        
+
+        marker_6b630ae666ee220f616ccf28fa0624ab.bindPopup(popup_a684a36197f29c947ea0232c25e80eb4)
+        ;
+
+        
+    
+    
+                marker_6b630ae666ee220f616ccf28fa0624ab.setIcon(div_icon_cdda53c71d614641d71f43e22a2bb38f);
+            
+    
+            var marker_669dc4b69ced02e06da50103ac0358fe = L.marker(
+                [36.449, 26.4007],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_4751134792de53b0c1f26fd664325273 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_368e714310116f57e1672508522053b0 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_6357f120912ae65fb189e6689fcf5879 = $(`<div id="html_6357f120912ae65fb189e6689fcf5879" style="width: 100.0%; height: 100.0%;">📍 EGE DENIZI<br>📊 Büyüklük: 1.8<br>🕳️ Derinlik: 125 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_368e714310116f57e1672508522053b0.setContent(html_6357f120912ae65fb189e6689fcf5879);
+            
+        
+
+        marker_669dc4b69ced02e06da50103ac0358fe.bindPopup(popup_368e714310116f57e1672508522053b0)
+        ;
+
+        
+    
+    
+                marker_669dc4b69ced02e06da50103ac0358fe.setIcon(div_icon_4751134792de53b0c1f26fd664325273);
+            
+    
+            var marker_12c10378e751c58610b983166001963e = L.marker(
+                [39.1557, 28.2455],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_e71ca8178c3fe6ca461226c2cdb1235c = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_3f421f043d4641788006c3a35c2d2c3f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_60b309497e21a6bcf1decd0934f65d25 = $(`<div id="html_60b309497e21a6bcf1decd0934f65d25" style="width: 100.0%; height: 100.0%;">📍 BAYRAKLI-SINDIRGI (BALIKESIR)<br>📊 Büyüklük: 2.4<br>🕳️ Derinlik: 12.4 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_3f421f043d4641788006c3a35c2d2c3f.setContent(html_60b309497e21a6bcf1decd0934f65d25);
+            
+        
+
+        marker_12c10378e751c58610b983166001963e.bindPopup(popup_3f421f043d4641788006c3a35c2d2c3f)
+        ;
+
+        
+    
+    
+                marker_12c10378e751c58610b983166001963e.setIcon(div_icon_e71ca8178c3fe6ca461226c2cdb1235c);
+            
+    
+            var marker_5ddb1939d1ca70bb8eb23815a49a9169 = L.marker(
+                [36.9617, 29.0957],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_f9751d3d9468f0371879bd2163d74d56 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_7ff841571f8c40d032608159b5b1b5a1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_392c325ed62ebec3ac128d3c76413662 = $(`<div id="html_392c325ed62ebec3ac128d3c76413662" style="width: 100.0%; height: 100.0%;">📍 KARABAYIR-CAMELI (DENIZLI)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 9.5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_7ff841571f8c40d032608159b5b1b5a1.setContent(html_392c325ed62ebec3ac128d3c76413662);
+            
+        
+
+        marker_5ddb1939d1ca70bb8eb23815a49a9169.bindPopup(popup_7ff841571f8c40d032608159b5b1b5a1)
+        ;
+
+        
+    
+    
+                marker_5ddb1939d1ca70bb8eb23815a49a9169.setIcon(div_icon_f9751d3d9468f0371879bd2163d74d56);
+            
+    
+            var marker_9864dda7a65126e55755cfff6ad945ab = L.marker(
+                [38.2407, 38.6602],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_208d64ea5cde9d58bca94f0dc8c44716 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_0087a19772ece2d5a1ded03a5e5822c7 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cacc139a145df25934f807a482b60d1e = $(`<div id="html_cacc139a145df25934f807a482b60d1e" style="width: 100.0%; height: 100.0%;">📍 KAVAKLIDERE-PUTURGE (MALATYA)<br>📊 Büyüklük: 1.4<br>🕳️ Derinlik: 2.3 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_0087a19772ece2d5a1ded03a5e5822c7.setContent(html_cacc139a145df25934f807a482b60d1e);
+            
+        
+
+        marker_9864dda7a65126e55755cfff6ad945ab.bindPopup(popup_0087a19772ece2d5a1ded03a5e5822c7)
+        ;
+
+        
+    
+    
+                marker_9864dda7a65126e55755cfff6ad945ab.setIcon(div_icon_208d64ea5cde9d58bca94f0dc8c44716);
+            
+    
+            var marker_30e5a28c7da18ae5ecdc201f92ac61b1 = L.marker(
+                [39.1715, 28.267],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_59773fe60034ef13a4a61b6aa11c4083 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_2e5aced86c4e2029b1a2a8237a24172c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0ed340dedd3b02717e8cfa66e9c58086 = $(`<div id="html_0ed340dedd3b02717e8cfa66e9c58086" style="width: 100.0%; height: 100.0%;">📍 ISIKLAR-SINDIRGI (BALIKESIR)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 5.4 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_2e5aced86c4e2029b1a2a8237a24172c.setContent(html_0ed340dedd3b02717e8cfa66e9c58086);
+            
+        
+
+        marker_30e5a28c7da18ae5ecdc201f92ac61b1.bindPopup(popup_2e5aced86c4e2029b1a2a8237a24172c)
+        ;
+
+        
+    
+    
+                marker_30e5a28c7da18ae5ecdc201f92ac61b1.setIcon(div_icon_59773fe60034ef13a4a61b6aa11c4083);
+            
+    
+            var marker_d6943764a7d8e637563c33e0ab92efbc = L.marker(
+                [39.2387, 28.991],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_3904c79638b3cfc3278608208cbcb80f = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_c909106ba88faf6b61de283f24aafff6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_10477831c30caf6c843c0b4d6847d99d = $(`<div id="html_10477831c30caf6c843c0b4d6847d99d" style="width: 100.0%; height: 100.0%;">📍 YEMISLI-SIMAV (KUTAHYA)<br>📊 Büyüklük: 2.6<br>🕳️ Derinlik: 6.9 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_c909106ba88faf6b61de283f24aafff6.setContent(html_10477831c30caf6c843c0b4d6847d99d);
+            
+        
+
+        marker_d6943764a7d8e637563c33e0ab92efbc.bindPopup(popup_c909106ba88faf6b61de283f24aafff6)
+        ;
+
+        
+    
+    
+                marker_d6943764a7d8e637563c33e0ab92efbc.setIcon(div_icon_3904c79638b3cfc3278608208cbcb80f);
+            
+    
+            var marker_976bd8255c2872fdf67aa0aecb5a35c2 = L.marker(
+                [39.0208, 32.5403],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_27dace1c348e7e1d57ef3b7ba76964b1 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_cecef3ee4bc50ea1ad7627edf7bd266e = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_fa2f92127c9518ea75c4e98e053fd004 = $(`<div id="html_fa2f92127c9518ea75c4e98e053fd004" style="width: 100.0%; height: 100.0%;">📍 CIMEN-CIHANBEYLI (KONYA)<br>📊 Büyüklük: 2.4<br>🕳️ Derinlik: 5.7 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_cecef3ee4bc50ea1ad7627edf7bd266e.setContent(html_fa2f92127c9518ea75c4e98e053fd004);
+            
+        
+
+        marker_976bd8255c2872fdf67aa0aecb5a35c2.bindPopup(popup_cecef3ee4bc50ea1ad7627edf7bd266e)
+        ;
+
+        
+    
+    
+                marker_976bd8255c2872fdf67aa0aecb5a35c2.setIcon(div_icon_27dace1c348e7e1d57ef3b7ba76964b1);
+            
+    
+            var marker_a014c7787d894cc57fd5c45cc4c707de = L.marker(
+                [35.4982, 27.488],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_1a0f94e36beda24519b0abd850069cfa = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_58ddf9d9a634d8422ce8750e396a510f = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_db61f69843ec639fedf61905fd11c74a = $(`<div id="html_db61f69843ec639fedf61905fd11c74a" style="width: 100.0%; height: 100.0%;">📍 AKDENIZ<br>📊 Büyüklük: 2.0<br>🕳️ Derinlik: 15.1 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_58ddf9d9a634d8422ce8750e396a510f.setContent(html_db61f69843ec639fedf61905fd11c74a);
+            
+        
+
+        marker_a014c7787d894cc57fd5c45cc4c707de.bindPopup(popup_58ddf9d9a634d8422ce8750e396a510f)
+        ;
+
+        
+    
+    
+                marker_a014c7787d894cc57fd5c45cc4c707de.setIcon(div_icon_1a0f94e36beda24519b0abd850069cfa);
+            
+    
+            var marker_1a2d23a1f6a8603df220bad10490787d = L.marker(
+                [39.1833, 28.1363],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_04642c4341bb891a97da126459e6f36a = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_dc1a5580890dda60e67763dc096c1bc9 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_cf1a6dfd0aba074edd36ad221fdf34bf = $(`<div id="html_cf1a6dfd0aba074edd36ad221fdf34bf" style="width: 100.0%; height: 100.0%;">📍 ORMANICI-SINDIRGI (BALIKESIR)<br>📊 Büyüklük: 1.6<br>🕳️ Derinlik: 12.8 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_dc1a5580890dda60e67763dc096c1bc9.setContent(html_cf1a6dfd0aba074edd36ad221fdf34bf);
+            
+        
+
+        marker_1a2d23a1f6a8603df220bad10490787d.bindPopup(popup_dc1a5580890dda60e67763dc096c1bc9)
+        ;
+
+        
+    
+    
+                marker_1a2d23a1f6a8603df220bad10490787d.setIcon(div_icon_04642c4341bb891a97da126459e6f36a);
+            
+    
+            var marker_95b53eb4f00faff78bca25cda85c72f8 = L.marker(
+                [39.2557, 29.0163],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_a34c9d7c83bf8ecb3c6f4c550f6a88cb = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_abd9a8048e9c3a73e2d54e8a7d2a7929 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e260dc6b2aa831c806c09523aa52b61c = $(`<div id="html_e260dc6b2aa831c806c09523aa52b61c" style="width: 100.0%; height: 100.0%;">📍 YESILDERE-SIMAV (KUTAHYA)<br>📊 Büyüklük: 1.4<br>🕳️ Derinlik: 1.2 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_abd9a8048e9c3a73e2d54e8a7d2a7929.setContent(html_e260dc6b2aa831c806c09523aa52b61c);
+            
+        
+
+        marker_95b53eb4f00faff78bca25cda85c72f8.bindPopup(popup_abd9a8048e9c3a73e2d54e8a7d2a7929)
+        ;
+
+        
+    
+    
+                marker_95b53eb4f00faff78bca25cda85c72f8.setIcon(div_icon_a34c9d7c83bf8ecb3c6f4c550f6a88cb);
+            
+    
+            var marker_f70f8efad8db965b60cb5ada079a6019 = L.marker(
+                [39.2093, 28.967],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_741dc4e0adc4f319b4d59b8691f6d276 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_25c987ed9561ea4f298fa6b8c09947dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ab5bfaf135993b9cc57ad7cf58201aad = $(`<div id="html_ab5bfaf135993b9cc57ad7cf58201aad" style="width: 100.0%; height: 100.0%;">📍 EGIRLER-SIMAV (KUTAHYA)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 23.2 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_25c987ed9561ea4f298fa6b8c09947dd.setContent(html_ab5bfaf135993b9cc57ad7cf58201aad);
+            
+        
+
+        marker_f70f8efad8db965b60cb5ada079a6019.bindPopup(popup_25c987ed9561ea4f298fa6b8c09947dd)
+        ;
+
+        
+    
+    
+                marker_f70f8efad8db965b60cb5ada079a6019.setIcon(div_icon_741dc4e0adc4f319b4d59b8691f6d276);
+            
+    
+            var marker_9e7a913266b5bf6973d09af94d26ae08 = L.marker(
+                [39.599, 28.2048],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_e40bb7d77a0f47d9ccbaae997d538d9d = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_0dd7b72983f79172d99382f3633069be = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_12fd59e207a17116c5682e76250d44ab = $(`<div id="html_12fd59e207a17116c5682e76250d44ab" style="width: 100.0%; height: 100.0%;">📍 OVACIK-KEPSUT (BALIKESIR)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 5.2 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_0dd7b72983f79172d99382f3633069be.setContent(html_12fd59e207a17116c5682e76250d44ab);
+            
+        
+
+        marker_9e7a913266b5bf6973d09af94d26ae08.bindPopup(popup_0dd7b72983f79172d99382f3633069be)
+        ;
+
+        
+    
+    
+                marker_9e7a913266b5bf6973d09af94d26ae08.setIcon(div_icon_e40bb7d77a0f47d9ccbaae997d538d9d);
+            
+    
+            var marker_4a4670730414ab604f58ec61387fb5c1 = L.marker(
+                [38.4645, 38.0492],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_6c6dccacb59ab6be378d36d390a1c796 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_35938a2a7c97ea776fcac49ee32d9805 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_9974d017c0d71b93f23019bb6b93bd36 = $(`<div id="html_9974d017c0d71b93f23019bb6b93bd36" style="width: 100.0%; height: 100.0%;">📍 YUKARIORUKCU-AKCADAG (MALATYA)<br>📊 Büyüklük: 1.2<br>🕳️ Derinlik: 3.3 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_35938a2a7c97ea776fcac49ee32d9805.setContent(html_9974d017c0d71b93f23019bb6b93bd36);
+            
+        
+
+        marker_4a4670730414ab604f58ec61387fb5c1.bindPopup(popup_35938a2a7c97ea776fcac49ee32d9805)
+        ;
+
+        
+    
+    
+                marker_4a4670730414ab604f58ec61387fb5c1.setIcon(div_icon_6c6dccacb59ab6be378d36d390a1c796);
+            
+    
+            var marker_f74f5865892f2790d90f44f4e7da89b6 = L.marker(
+                [36.7517, 36.2472],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_5bc5b139cf650908ec243fa7d73e9ddc = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_e9246158076bdf8a20bf4d640344c50c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_05682f0924c0b560b6f9530d22bed7eb = $(`<div id="html_05682f0924c0b560b6f9530d22bed7eb" style="width: 100.0%; height: 100.0%;">📍 KOZLUDERE-DORTYOL (HATAY)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 10.1 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_e9246158076bdf8a20bf4d640344c50c.setContent(html_05682f0924c0b560b6f9530d22bed7eb);
+            
+        
+
+        marker_f74f5865892f2790d90f44f4e7da89b6.bindPopup(popup_e9246158076bdf8a20bf4d640344c50c)
+        ;
+
+        
+    
+    
+                marker_f74f5865892f2790d90f44f4e7da89b6.setIcon(div_icon_5bc5b139cf650908ec243fa7d73e9ddc);
+            
+    
+            var marker_59ba30b954ce580ca7fc0d2b72775c58 = L.marker(
+                [34.9492, 25.9572],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_f6dc3f2baa646741dca6c252629f700e = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_da3b58738d37559d91be01ccd541cbd1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e90c756c8182a731f8e988c431884ef4 = $(`<div id="html_e90c756c8182a731f8e988c431884ef4" style="width: 100.0%; height: 100.0%;">📍 GIRIT ADASI (AKDENIZ)<br>📊 Büyüklük: 2.3<br>🕳️ Derinlik: 9 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_da3b58738d37559d91be01ccd541cbd1.setContent(html_e90c756c8182a731f8e988c431884ef4);
+            
+        
+
+        marker_59ba30b954ce580ca7fc0d2b72775c58.bindPopup(popup_da3b58738d37559d91be01ccd541cbd1)
+        ;
+
+        
+    
+    
+                marker_59ba30b954ce580ca7fc0d2b72775c58.setIcon(div_icon_f6dc3f2baa646741dca6c252629f700e);
+            
+    
+            var marker_baddf18c5faac0960cc23b731a006675 = L.marker(
+                [35.9028, 27.969],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_1e2ae916f6ead4149347609498bdf5fe = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_7bbee9b9f6dd180c056f1382bb7a0e31 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_8808decb78b3feb38f6f74498bb2123f = $(`<div id="html_8808decb78b3feb38f6f74498bb2123f" style="width: 100.0%; height: 100.0%;">📍 AKDENIZ<br>📊 Büyüklük: 1.9<br>🕳️ Derinlik: 5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_7bbee9b9f6dd180c056f1382bb7a0e31.setContent(html_8808decb78b3feb38f6f74498bb2123f);
+            
+        
+
+        marker_baddf18c5faac0960cc23b731a006675.bindPopup(popup_7bbee9b9f6dd180c056f1382bb7a0e31)
+        ;
+
+        
+    
+    
+                marker_baddf18c5faac0960cc23b731a006675.setIcon(div_icon_1e2ae916f6ead4149347609498bdf5fe);
+            
+    
+            var marker_231995564024f441f4443f7da6c8b1a2 = L.marker(
+                [34.7855, 25.9743],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_723720b6068d716e98926c0db3e4e101 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_8b84316b44541f9a6d43e3b56db6f0b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_a5a7738a5611fa62bb034df25293fd93 = $(`<div id="html_a5a7738a5611fa62bb034df25293fd93" style="width: 100.0%; height: 100.0%;">📍 GIRIT ADASI ACIKLARI (AKDENIZ)<br>📊 Büyüklük: 2.4<br>🕳️ Derinlik: 6.8 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_8b84316b44541f9a6d43e3b56db6f0b6.setContent(html_a5a7738a5611fa62bb034df25293fd93);
+            
+        
+
+        marker_231995564024f441f4443f7da6c8b1a2.bindPopup(popup_8b84316b44541f9a6d43e3b56db6f0b6)
+        ;
+
+        
+    
+    
+                marker_231995564024f441f4443f7da6c8b1a2.setIcon(div_icon_723720b6068d716e98926c0db3e4e101);
+            
+    
+            var marker_ccf41d3ce5914d9bdb0440b96c22a942 = L.marker(
+                [37.6443, 36.0102],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_7c6e634c4a9d19d207d52beaa9156703 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_b10273f722f84ba039280503a8935767 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_ebb7c6de0119c3aaccb557cbb0165a35 = $(`<div id="html_ebb7c6de0119c3aaccb557cbb0165a35" style="width: 100.0%; height: 100.0%;">📍 BOZTAHTA-KOZAN (ADANA)<br>📊 Büyüklük: 2.4<br>🕳️ Derinlik: 8.3 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_b10273f722f84ba039280503a8935767.setContent(html_ebb7c6de0119c3aaccb557cbb0165a35);
+            
+        
+
+        marker_ccf41d3ce5914d9bdb0440b96c22a942.bindPopup(popup_b10273f722f84ba039280503a8935767)
+        ;
+
+        
+    
+    
+                marker_ccf41d3ce5914d9bdb0440b96c22a942.setIcon(div_icon_7c6e634c4a9d19d207d52beaa9156703);
+            
+    
+            var marker_9dda3aa672224a1654f7843137af1e5e = L.marker(
+                [35.8232, 28.1098],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_dafe73249604af953d2e45cafd5c3f7e = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_4da3260d82e008cfcc63556b1d094466 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_1661840ba99a9f481278a345504eb647 = $(`<div id="html_1661840ba99a9f481278a345504eb647" style="width: 100.0%; height: 100.0%;">📍 AKDENIZ<br>📊 Büyüklük: 1.9<br>🕳️ Derinlik: 16.8 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_4da3260d82e008cfcc63556b1d094466.setContent(html_1661840ba99a9f481278a345504eb647);
+            
+        
+
+        marker_9dda3aa672224a1654f7843137af1e5e.bindPopup(popup_4da3260d82e008cfcc63556b1d094466)
+        ;
+
+        
+    
+    
+                marker_9dda3aa672224a1654f7843137af1e5e.setIcon(div_icon_dafe73249604af953d2e45cafd5c3f7e);
+            
+    
+            var marker_b8fc543ac590c392020829d4842374ca = L.marker(
+                [34.9635, 25.9352],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_8ce4b8b0343a700c545750faf298d97d = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_8e309ceecdc771274ccb5ab0b1f84e8b = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e7dc1c42b894fa3db0401b03277f990f = $(`<div id="html_e7dc1c42b894fa3db0401b03277f990f" style="width: 100.0%; height: 100.0%;">📍 GIRIT ADASI (AKDENIZ)<br>📊 Büyüklük: 2.1<br>🕳️ Derinlik: 2.1 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_8e309ceecdc771274ccb5ab0b1f84e8b.setContent(html_e7dc1c42b894fa3db0401b03277f990f);
+            
+        
+
+        marker_b8fc543ac590c392020829d4842374ca.bindPopup(popup_8e309ceecdc771274ccb5ab0b1f84e8b)
+        ;
+
+        
+    
+    
+                marker_b8fc543ac590c392020829d4842374ca.setIcon(div_icon_8ce4b8b0343a700c545750faf298d97d);
+            
+    
+            var marker_02d036b9410fcc8c668a2a205abcff50 = L.marker(
+                [39.1707, 28.1143],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_a1eeafd77702eaa8bb099389f07be44e = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_274f71456d3182bf5c2fba63aab3cee2 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c00a572e35208dac0ae2c9da1d75ba88 = $(`<div id="html_c00a572e35208dac0ae2c9da1d75ba88" style="width: 100.0%; height: 100.0%;">📍 ORMANICI-SINDIRGI (BALIKESIR)<br>📊 Büyüklük: 1.8<br>🕳️ Derinlik: 9.1 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_274f71456d3182bf5c2fba63aab3cee2.setContent(html_c00a572e35208dac0ae2c9da1d75ba88);
+            
+        
+
+        marker_02d036b9410fcc8c668a2a205abcff50.bindPopup(popup_274f71456d3182bf5c2fba63aab3cee2)
+        ;
+
+        
+    
+    
+                marker_02d036b9410fcc8c668a2a205abcff50.setIcon(div_icon_a1eeafd77702eaa8bb099389f07be44e);
+            
+    
+            var marker_ff4f6856c01b5a937e8c02c29e8609cc = L.marker(
+                [39.5772, 39.8233],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_148add23f475ae93040fa463813df4ae = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_036dc9b2570c94e93bc3efa2c1e3fe4c = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_c9ead743842628585d941e3493ea6a5e = $(`<div id="html_c9ead743842628585d941e3493ea6a5e" style="width: 100.0%; height: 100.0%;">📍 DEREKOYU-PULUMUR (TUNCELI)<br>📊 Büyüklük: 2.0<br>🕳️ Derinlik: 8.5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_036dc9b2570c94e93bc3efa2c1e3fe4c.setContent(html_c9ead743842628585d941e3493ea6a5e);
+            
+        
+
+        marker_ff4f6856c01b5a937e8c02c29e8609cc.bindPopup(popup_036dc9b2570c94e93bc3efa2c1e3fe4c)
+        ;
+
+        
+    
+    
+                marker_ff4f6856c01b5a937e8c02c29e8609cc.setIcon(div_icon_148add23f475ae93040fa463813df4ae);
+            
+    
+            var marker_e9cc8d173369a61ba08666ca7ab6fa1b = L.marker(
+                [39.222, 29.0697],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_a2ac8987a83a219a394a09a948fdf43a = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_0802995d3cdbc9a761c5340ae1c2c9b6 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_71f90954c53d8fcb2d8611c16779f205 = $(`<div id="html_71f90954c53d8fcb2d8611c16779f205" style="width: 100.0%; height: 100.0%;">📍 KATRANDAGI-EMET (KUTAHYA)<br>📊 Büyüklük: 1.3<br>🕳️ Derinlik: 1.8 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_0802995d3cdbc9a761c5340ae1c2c9b6.setContent(html_71f90954c53d8fcb2d8611c16779f205);
+            
+        
+
+        marker_e9cc8d173369a61ba08666ca7ab6fa1b.bindPopup(popup_0802995d3cdbc9a761c5340ae1c2c9b6)
+        ;
+
+        
+    
+    
+                marker_e9cc8d173369a61ba08666ca7ab6fa1b.setIcon(div_icon_a2ac8987a83a219a394a09a948fdf43a);
+            
+    
+            var marker_b2017ac312afe703451205a7c34d4546 = L.marker(
+                [39.8947, 26.3242],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_fd54e8365dc4e8531f2c295a94a8be33 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_922deee5ad1cbc87a48c7f3bbfd3f8cb = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_f2cbaec3f8f778f565d7288eb1132fa4 = $(`<div id="html_f2cbaec3f8f778f565d7288eb1132fa4" style="width: 100.0%; height: 100.0%;">📍 DERBENTBASI-EZINE (CANAKKALE)<br>📊 Büyüklük: 1.0<br>🕳️ Derinlik: 3.5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_922deee5ad1cbc87a48c7f3bbfd3f8cb.setContent(html_f2cbaec3f8f778f565d7288eb1132fa4);
+            
+        
+
+        marker_b2017ac312afe703451205a7c34d4546.bindPopup(popup_922deee5ad1cbc87a48c7f3bbfd3f8cb)
+        ;
+
+        
+    
+    
+                marker_b2017ac312afe703451205a7c34d4546.setIcon(div_icon_fd54e8365dc4e8531f2c295a94a8be33);
+            
+    
+            var marker_9149fe4cf3d37f1f505978b057145b3b = L.marker(
+                [38.3448, 26.6957],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_db1f07d8758b50d7ca0c4939f2e21adf = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_11b99ffee19c3741bd6ad2b742910945 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_e924351c50b48642a67a845009c8ef9d = $(`<div id="html_e924351c50b48642a67a845009c8ef9d" style="width: 100.0%; height: 100.0%;">📍 URLA (IZMIR)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 4.3 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_11b99ffee19c3741bd6ad2b742910945.setContent(html_e924351c50b48642a67a845009c8ef9d);
+            
+        
+
+        marker_9149fe4cf3d37f1f505978b057145b3b.bindPopup(popup_11b99ffee19c3741bd6ad2b742910945)
+        ;
+
+        
+    
+    
+                marker_9149fe4cf3d37f1f505978b057145b3b.setIcon(div_icon_db1f07d8758b50d7ca0c4939f2e21adf);
+            
+    
+            var marker_36c3cf9faa7928136893d265cd9f8d6d = L.marker(
+                [39.8647, 26.2903],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_0d507e6c1298e442c919b96fa09d71b2 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_1f73b2efb24e596e455feae7ab3f4a08 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_0869fa983b936208677d769103de249e = $(`<div id="html_0869fa983b936208677d769103de249e" style="width: 100.0%; height: 100.0%;">📍 PINARBASI-EZINE (CANAKKALE)<br>📊 Büyüklük: 0.9<br>🕳️ Derinlik: 5.8 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_1f73b2efb24e596e455feae7ab3f4a08.setContent(html_0869fa983b936208677d769103de249e);
+            
+        
+
+        marker_36c3cf9faa7928136893d265cd9f8d6d.bindPopup(popup_1f73b2efb24e596e455feae7ab3f4a08)
+        ;
+
+        
+    
+    
+                marker_36c3cf9faa7928136893d265cd9f8d6d.setIcon(div_icon_0d507e6c1298e442c919b96fa09d71b2);
+            
+    
+            var marker_aa4925e0ebbddb5f4824dd3421c02689 = L.marker(
+                [39.7993, 26.2417],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_10d7a6567bfd9478efdcfb97b10a6ec0 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_75eef82963c8b0bc2a6245644f32b790 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_eb657e6032a28715e1f8bdf2ae8cf86b = $(`<div id="html_eb657e6032a28715e1f8bdf2ae8cf86b" style="width: 100.0%; height: 100.0%;">📍 GOKCEBAYIR-EZINE (CANAKKALE)<br>📊 Büyüklük: 1.1<br>🕳️ Derinlik: 4.5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_75eef82963c8b0bc2a6245644f32b790.setContent(html_eb657e6032a28715e1f8bdf2ae8cf86b);
+            
+        
+
+        marker_aa4925e0ebbddb5f4824dd3421c02689.bindPopup(popup_75eef82963c8b0bc2a6245644f32b790)
+        ;
+
+        
+    
+    
+                marker_aa4925e0ebbddb5f4824dd3421c02689.setIcon(div_icon_10d7a6567bfd9478efdcfb97b10a6ec0);
+            
+    
+            var marker_3bfb14b8350d388e343f5db8fdae0ec9 = L.marker(
+                [38.3445, 26.72],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_d3fca4913c7eb92f2a024e139d417b8c = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_d8f0fd8bac72839c96703ea1134c21d1 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_03ec4b96d60ac26883c4c7fc2f582d53 = $(`<div id="html_03ec4b96d60ac26883c4c7fc2f582d53" style="width: 100.0%; height: 100.0%;">📍 URLA (IZMIR)<br>📊 Büyüklük: 1.7<br>🕳️ Derinlik: 9.9 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_d8f0fd8bac72839c96703ea1134c21d1.setContent(html_03ec4b96d60ac26883c4c7fc2f582d53);
+            
+        
+
+        marker_3bfb14b8350d388e343f5db8fdae0ec9.bindPopup(popup_d8f0fd8bac72839c96703ea1134c21d1)
+        ;
+
+        
+    
+    
+                marker_3bfb14b8350d388e343f5db8fdae0ec9.setIcon(div_icon_d3fca4913c7eb92f2a024e139d417b8c);
+            
+    
+            var marker_7c14da6aa4d08fd7b2c78f3161925e25 = L.marker(
+                [39.2137, 29.001],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_87cbd3ecd2486b4daf307ae55dc37309 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_2b1870683cd58dc232d0fbbcd6044500 = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_48b0fd9462869b5ed83cfc831b8c41c2 = $(`<div id="html_48b0fd9462869b5ed83cfc831b8c41c2" style="width: 100.0%; height: 100.0%;">📍 EGIRLER-SIMAV (KUTAHYA)<br>📊 Büyüklük: 1.3<br>🕳️ Derinlik: 5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_2b1870683cd58dc232d0fbbcd6044500.setContent(html_48b0fd9462869b5ed83cfc831b8c41c2);
+            
+        
+
+        marker_7c14da6aa4d08fd7b2c78f3161925e25.bindPopup(popup_2b1870683cd58dc232d0fbbcd6044500)
+        ;
+
+        
+    
+    
+                marker_7c14da6aa4d08fd7b2c78f3161925e25.setIcon(div_icon_87cbd3ecd2486b4daf307ae55dc37309);
+            
+    
+            var marker_7b3205f96781a59f5b02a230d3d1c780 = L.marker(
+                [38.309, 38.8008],
+                {
+}
+            ).addTo(map_8b74702afc37d28b184b60c70167499e);
+        
+    
+            var div_icon_a56094271032d3c5db3b3e17a879c664 = L.divIcon({
+  "html": "\u003cstyle\u003e\n                @keyframes pulse {\n                    0% { transform: scale(0.5); opacity: 1; }\n                    100% { transform: scale(2.5); opacity: 0; }\n                }\n                \u003c/style\u003e\n                \u003cdiv style=\"width: 40px; height: 40px; background-color: green; border-radius: 50%; animation: pulse 1.5s infinite;\"\u003e\u003c/div\u003e",
+  "className": "empty",
+});
+        
+    
+        var popup_d6776a3f5992459b7d9fc1486dc598dd = L.popup({
+  "maxWidth": "100%",
+});
+
+        
+            
+                var html_102f8bfa317d945c3000085d8dc64750 = $(`<div id="html_102f8bfa317d945c3000085d8dc64750" style="width: 100.0%; height: 100.0%;">📍 BOLUKKAYA-PUTURGE (MALATYA)<br>📊 Büyüklük: 2.0<br>🕳️ Derinlik: 2.5 km<br>⚠️ DÜŞÜK (LOW)</div>`)[0];
+                popup_d6776a3f5992459b7d9fc1486dc598dd.setContent(html_102f8bfa317d945c3000085d8dc64750);
+            
+        
+
+        marker_7b3205f96781a59f5b02a230d3d1c780.bindPopup(popup_d6776a3f5992459b7d9fc1486dc598dd)
+        ;
+
+        
+    
+    
+                marker_7b3205f96781a59f5b02a230d3d1c780.setIcon(div_icon_a56094271032d3c5db3b3e17a879c664);
+            
+</script>
+</html>
